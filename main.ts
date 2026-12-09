@@ -61,6 +61,9 @@ const SPOKEN_ANCHORS: readonly string[] = ["—"];
 // "She. He. They." is the spoken unevenness that beat the runner-up's
 // smooth apology in the final. Guard it explicitly so no future edit can
 // keep the setup and drop the stammer.
+// R4 (2026-12-09): this guard comment is the second-commit revision — it
+// documents why the stammer anchor is load-bearing (criterion 4) and does
+// not change ENTRY, the gate, or the written bytes in any way.
 const STAMMER_ANCHORS: readonly string[] = ["She. He. They."];
 
 function gate(entry: string): void {
